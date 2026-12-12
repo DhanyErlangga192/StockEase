@@ -1,32 +1,39 @@
 # StockEase
 ## Web-Based Inventory Management System
 
-StockEase merupakan aplikasi berbasis web yang dikembangkan untuk membantu proses pengelolaan inventaris barang secara terstruktur. Sistem ini dirancang untuk mengelola data barang, kategori, transaksi stok masuk dan keluar, riwayat transaksi, serta pengguna dengan pembagian hak akses berdasarkan peran.
+StockEase merupakan aplikasi berbasis web yang dikembangkan untuk membantu proses pengelolaan inventaris barang secara terstruktur dan efisien. Aplikasi ini menyediakan pengelolaan data barang, kategori, transaksi stok masuk dan keluar, riwayat transaksi, serta manajemen pengguna dengan pembagian hak akses berdasarkan peran.
 
-Proyek ini dikembangkan sebagai pemenuhan tugas akhir mata kuliah **Pemrograman Berbasis Platform (PBP)**, Program Studi Teknik Informatika, Universitas Negeri Surabaya.
+StockEase dikembangkan sebagai proyek akhir mata kuliah **Pemrograman Berbasis Platform (PBP)**, Program Studi Teknik Informatika, Universitas Negeri Surabaya.
+
+---
 
 ## 1. Identitas Tim Pengembang
 
-| No. | Nama | NIM | Tanggung Jawab |
+| No. | Nama | NIM | Tanggung Jawab Utama |
 |---|---|---|---|
 | 1 | Dhany Erlangga | 25051204192 | Pengembangan Transaksi Stok |
 | 2 | Adiyandra Vlatienska Pungkaswan | 25051204066 | Autentikasi dan Manajemen Pengguna |
 | 3 | Moaadh Ghamdan Ali Abdulqadeer | 25051204253 | Dashboard dan Integrasi Frontend |
 | 4 | Muhammad Akmal Nabil | 25051204224 | Manajemen Barang dan Kategori |
 
-Seluruh anggota berkontribusi dalam proses pengembangan, integrasi, dan pengujian sistem sesuai pembagian tanggung jawab masing-masing.
+Seluruh anggota berkontribusi dalam proses pengembangan, integrasi, dan pengujian aplikasi sesuai pembagian tanggung jawab masing-masing.
+
+---
 
 ## 2. Tujuan Pengembangan
 
-StockEase dikembangkan dengan tujuan:
-- Mempermudah pengelolaan data inventaris barang.
-- Mengelola data kategori dan informasi barang.
-- Mencatat transaksi stok masuk dan stok keluar.
-- Menyediakan riwayat transaksi inventaris.
-- Menampilkan ringkasan informasi inventaris melalui dashboard.
-- Menerapkan pembagian hak akses pengguna berdasarkan peran.
+StockEase dikembangkan untuk:
 
-## 3. Fitur Sistem
+- Mempermudah pengelolaan data inventaris barang.
+- Mengelola informasi barang dan kategori secara terstruktur.
+- Mencatat transaksi stok masuk (*Stock In*) dan stok keluar (*Stock Out*).
+- Menyediakan riwayat transaksi yang dapat dicari dan difilter.
+- Menampilkan ringkasan kondisi inventaris melalui dashboard.
+- Menerapkan pembagian hak akses berdasarkan peran pengguna.
+
+---
+
+## 3. Fitur Aplikasi
 
 ### 3.1 Autentikasi Pengguna
 - Login dan logout.
@@ -35,14 +42,15 @@ StockEase dikembangkan dengan tujuan:
 - Pengelolaan sesi pengguna.
 
 ### 3.2 Dashboard
-- Menampilkan jumlah barang dan kategori.
+- Menampilkan jumlah barang.
+- Menampilkan jumlah kategori.
 - Menampilkan total stok inventaris.
 - Menampilkan informasi barang dengan stok rendah.
-- Menampilkan ringkasan pergerakan stok.
+- Menampilkan ringkasan pergerakan stok selama tujuh hari.
 - Menampilkan transaksi terbaru.
 
 ### 3.3 Manajemen Kategori
-- Menambahkan kategori.
+- Menambahkan kategori barang.
 - Menampilkan daftar kategori.
 - Mengubah informasi kategori.
 - Menghapus kategori.
@@ -52,26 +60,31 @@ StockEase dikembangkan dengan tujuan:
 - Menampilkan daftar barang.
 - Mengubah informasi barang.
 - Menghapus data barang.
-- Pencarian dan penyaringan data barang.
+- Melakukan pencarian dan penyaringan data barang.
 
 ### 3.5 Transaksi Stok
 - Mencatat transaksi stok masuk (*Stock In*).
 - Mencatat transaksi stok keluar (*Stock Out*).
-- Menentukan barang dan jumlah transaksi.
+- Memilih barang yang akan ditransaksikan.
+- Menentukan jumlah transaksi.
 - Menambahkan catatan transaksi.
 - Memperbarui jumlah stok berdasarkan transaksi.
 
 ### 3.6 Riwayat Transaksi
 - Menampilkan riwayat transaksi inventaris.
-- Pencarian transaksi.
-- Penyaringan berdasarkan jenis dan tanggal transaksi.
+- Melakukan pencarian transaksi berdasarkan nama atau kode barang.
+- Memfilter transaksi berdasarkan jenis transaksi.
+- Memfilter transaksi berdasarkan rentang tanggal.
 - Menampilkan informasi barang, jumlah, pengguna, dan waktu transaksi.
 
 ### 3.7 Manajemen Pengguna
 - Menampilkan daftar pengguna.
 - Mengelola akun pengguna.
 - Mengatur peran pengguna.
-- Mengelola persetujuan registrasi Staff.
+- Menampilkan status persetujuan akun.
+- Menyetujui registrasi pengguna dengan peran Staff.
+
+---
 
 ## 4. Hak Akses Pengguna
 
@@ -86,8 +99,14 @@ StockEase menerapkan dua jenis peran pengguna, yaitu Admin dan Staff.
 | Melakukan Stock In | Ya | Ya |
 | Melakukan Stock Out | Ya | Ya |
 | Melihat Riwayat Transaksi | Ya | Ya |
-| Mengelola Pengguna | Ya | Tidak |
+| Mengakses Manajemen Pengguna | Ya | Tidak |
 | Menyetujui Registrasi Staff | Ya | Tidak |
+
+**Admin** memiliki hak akses untuk mengelola inventaris, kategori, transaksi stok, dan akun pengguna.
+
+**Staff** memiliki hak akses untuk melihat informasi inventaris serta melakukan transaksi stok masuk dan stok keluar.
+
+---
 
 ## 5. Teknologi yang Digunakan
 
@@ -103,11 +122,14 @@ StockEase menerapkan dua jenis peran pengguna, yaitu Admin dan Staff.
 | Chart.js | Visualisasi data dashboard |
 | Vite | Build tool frontend |
 | Composer | Dependency manager PHP |
-| npm | Dependency manager JavaScript |
+| Node.js dan npm | Lingkungan dan dependency manager JavaScript |
+
+---
 
 ## 6. Persyaratan Sistem
 
-Untuk menjalankan aplikasi secara lokal, diperlukan:
+Sebelum menjalankan aplikasi, pastikan perangkat telah memiliki:
+
 - PHP versi 8.2 atau lebih baru.
 - Composer.
 - MySQL atau MariaDB.
@@ -117,9 +139,13 @@ Untuk menjalankan aplikasi secara lokal, diperlukan:
 
 XAMPP dapat digunakan sebagai lingkungan pengembangan lokal untuk menjalankan Apache dan MySQL.
 
+---
+
 ## 7. Instalasi dan Konfigurasi
 
 ### 7.1 Clone Repository
+
+Unduh source code dari repository GitHub:
 
 ```bash
 git clone https://github.com/DhanyErlangga192/StockEase.git
@@ -147,15 +173,15 @@ npm install
 
 ### 7.3 Konfigurasi Environment
 
-Salin file `.env.example` menjadi `.env`:
+Salin file `.env.example` menjadi `.env`.
 
-Windows CMD:
+Untuk Windows CMD:
 
 ```bash
 copy .env.example .env
 ```
 
-Sesuaikan konfigurasi database pada file `.env`:
+Buka file `.env`, kemudian sesuaikan konfigurasi database:
 
 ```env
 DB_CONNECTION=mysql
@@ -166,9 +192,11 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Sesuaikan username dan password dengan konfigurasi MySQL pada lingkungan masing-masing.
+Sesuaikan username dan password dengan konfigurasi MySQL pada perangkat masing-masing.
 
 ### 7.4 Generate Application Key
+
+Jalankan perintah:
 
 ```bash
 php artisan key:generate
@@ -176,13 +204,23 @@ php artisan key:generate
 
 ### 7.5 Membuat Database
 
-Buat database dengan nama `stockease_db` melalui phpMyAdmin atau MySQL.
+Buat database dengan nama:
+
+```text
+stockease_db
+```
+
+Database dapat dibuat melalui phpMyAdmin atau MySQL.
 
 ### 7.6 Menjalankan Migration
+
+Jalankan migration untuk membuat tabel-tabel yang diperlukan aplikasi:
 
 ```bash
 php artisan migrate
 ```
+
+Pastikan akun Admin awal telah tersedia sebelum melakukan pengelolaan pengguna dan persetujuan registrasi Staff.
 
 ### 7.7 Menjalankan Aplikasi
 
@@ -192,25 +230,43 @@ Jalankan server Laravel:
 php artisan serve
 ```
 
-Jalankan Vite pada terminal terpisah:
+Pada terminal terpisah, jalankan Vite untuk lingkungan pengembangan:
 
 ```bash
 npm run dev
 ```
 
-Aplikasi dapat diakses melalui alamat:
+Aplikasi dapat diakses melalui browser pada alamat:
 
 ```text
 http://127.0.0.1:8000
 ```
 
+### 7.8 Build Frontend untuk Produksi
+
+Untuk menghasilkan aset frontend yang siap digunakan pada lingkungan produksi, jalankan:
+
+```bash
+npm run build
+```
+
+---
+
 ## 8. Struktur Direktori
+
+Struktur utama proyek StockEase:
 
 ```text
 StockEase/
 ├── app/
 │   ├── Http/
 │   │   ├── Controllers/
+│   │   │   ├── Auth/
+│   │   │   ├── CategoryController.php
+│   │   │   ├── DashboardController.php
+│   │   │   ├── ItemController.php
+│   │   │   ├── StockTransactionController.php
+│   │   │   └── UserManagementController.php
 │   │   └── Middleware/
 │   ├── Models/
 │   └── Providers/
@@ -232,9 +288,13 @@ StockEase/
 ├── .gitignore
 ├── artisan
 ├── composer.json
+├── composer.lock
 ├── package.json
+├── package-lock.json
 └── vite.config.js
 ```
+
+---
 
 ## 9. Identitas Akademik
 
@@ -246,16 +306,36 @@ StockEase/
 | Fakultas | Fakultas Teknik |
 | Universitas | Universitas Negeri Surabaya |
 | Dosen Pengampu | Rifqi Abdillah, M.Kom. |
-| Tahun Akademik | 2026 |
+| Tahun | 2026 |
 
-## 10. Repository
+---
 
-Source code StockEase disimpan dan dikelola menggunakan GitHub.
+## 10. Repository GitHub
 
-Repository: https://github.com/DhanyErlangga192/StockEase
+Source code StockEase dikelola menggunakan Git dan disimpan pada repository GitHub.
+
+**Repository:**
+
+https://github.com/DhanyErlangga192/StockEase
+
+Repository saat ini menggunakan pengaturan akses Private.
+
+---
 
 ## 11. Status Pengembangan
 
-Pengembangan fitur utama dan pengujian fungsional aplikasi telah diselesaikan pada lingkungan lokal. Repository GitHub telah dibuat dan source code telah diunggah.
+Pengembangan fitur utama StockEase telah diselesaikan dan aplikasi telah melalui pengujian fungsional pada lingkungan lokal.
 
-Tahap selanjutnya meliputi deployment aplikasi ke lingkungan hosting, pengujian pada lingkungan produksi, serta finalisasi dokumentasi proyek.
+Source code telah diunggah ke repository GitHub, termasuk dokumentasi proyek dan pembagian tanggung jawab tim.
+
+Tahapan lanjutan proyek meliputi:
+
+1. Deployment aplikasi ke layanan hosting.
+2. Konfigurasi database pada lingkungan produksi.
+3. Pengujian aplikasi setelah deployment.
+4. Pengujian performa menggunakan PageSpeed Insights.
+5. Penyelesaian laporan akhir dan persiapan presentasi proyek.
+
+---
+
+**StockEase — Simplifying Inventory Management.**
