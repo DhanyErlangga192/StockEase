@@ -1,66 +1,261 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# StockEase
+## Web-Based Inventory Management System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+StockEase merupakan aplikasi berbasis web yang dikembangkan untuk membantu proses pengelolaan inventaris barang secara terstruktur. Sistem ini dirancang untuk mengelola data barang, kategori, transaksi stok masuk dan keluar, riwayat transaksi, serta pengguna dengan pembagian hak akses berdasarkan peran.
 
-## About Laravel
+Proyek ini dikembangkan sebagai pemenuhan tugas akhir mata kuliah **Pemrograman Berbasis Platform (PBP)**, Program Studi Teknik Informatika, Universitas Negeri Surabaya.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 1. Identitas Tim Pengembang
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+| No. | Nama | NIM | Tanggung Jawab |
+|---|---|---|---|
+| 1 | Dhany Erlangga | 25051204192 | Pengembangan Transaksi Stok |
+| 2 | Adiyandra Vlatienska Pungkaswan | 25051204066 | Autentikasi dan Manajemen Pengguna |
+| 3 | Moaadh Ghamdan Ali Abdulqadeer | 25051204253 | Dashboard dan Integrasi Frontend |
+| 4 | Muhammad Akmal Nabil | 25051204224 | Manajemen Barang dan Kategori |
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Seluruh anggota berkontribusi dalam proses pengembangan, integrasi, dan pengujian sistem sesuai pembagian tanggung jawab masing-masing.
 
-## Learning Laravel
+## 2. Tujuan Pengembangan
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+StockEase dikembangkan dengan tujuan:
+- Mempermudah pengelolaan data inventaris barang.
+- Mengelola data kategori dan informasi barang.
+- Mencatat transaksi stok masuk dan stok keluar.
+- Menyediakan riwayat transaksi inventaris.
+- Menampilkan ringkasan informasi inventaris melalui dashboard.
+- Menerapkan pembagian hak akses pengguna berdasarkan peran.
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+## 3. Fitur Sistem
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 3.1 Autentikasi Pengguna
+- Login dan logout.
+- Registrasi akun pengguna.
+- Validasi data autentikasi.
+- Pengelolaan sesi pengguna.
 
-## Laravel Sponsors
+### 3.2 Dashboard
+- Menampilkan jumlah barang dan kategori.
+- Menampilkan total stok inventaris.
+- Menampilkan informasi barang dengan stok rendah.
+- Menampilkan ringkasan pergerakan stok.
+- Menampilkan transaksi terbaru.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### 3.3 Manajemen Kategori
+- Menambahkan kategori.
+- Menampilkan daftar kategori.
+- Mengubah informasi kategori.
+- Menghapus kategori.
 
-### Premium Partners
+### 3.4 Manajemen Barang
+- Menambahkan data barang.
+- Menampilkan daftar barang.
+- Mengubah informasi barang.
+- Menghapus data barang.
+- Pencarian dan penyaringan data barang.
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+### 3.5 Transaksi Stok
+- Mencatat transaksi stok masuk (*Stock In*).
+- Mencatat transaksi stok keluar (*Stock Out*).
+- Menentukan barang dan jumlah transaksi.
+- Menambahkan catatan transaksi.
+- Memperbarui jumlah stok berdasarkan transaksi.
 
-## Contributing
+### 3.6 Riwayat Transaksi
+- Menampilkan riwayat transaksi inventaris.
+- Pencarian transaksi.
+- Penyaringan berdasarkan jenis dan tanggal transaksi.
+- Menampilkan informasi barang, jumlah, pengguna, dan waktu transaksi.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 3.7 Manajemen Pengguna
+- Menampilkan daftar pengguna.
+- Mengelola akun pengguna.
+- Mengatur peran pengguna.
+- Mengelola persetujuan registrasi Staff.
 
-## Code of Conduct
+## 4. Hak Akses Pengguna
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+StockEase menerapkan dua jenis peran pengguna, yaitu Admin dan Staff.
 
-## Security Vulnerabilities
+| Hak Akses | Admin | Staff |
+|---|:---:|:---:|
+| Mengakses Dashboard | Ya | Ya |
+| Melihat Data Barang | Ya | Ya |
+| Mengelola Data Barang | Ya | Tidak |
+| Mengelola Kategori | Ya | Tidak |
+| Melakukan Stock In | Ya | Ya |
+| Melakukan Stock Out | Ya | Ya |
+| Melihat Riwayat Transaksi | Ya | Ya |
+| Mengelola Pengguna | Ya | Tidak |
+| Menyetujui Registrasi Staff | Ya | Tidak |
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## 5. Teknologi yang Digunakan
 
-## License
+| Teknologi | Keterangan |
+|---|---|
+| PHP 8.2 | Bahasa pemrograman backend |
+| Laravel 12 | Framework pengembangan aplikasi |
+| MySQL | Sistem manajemen basis data |
+| Bootstrap 5.3.3 | Framework antarmuka pengguna |
+| HTML | Struktur halaman web |
+| CSS | Pengaturan tampilan halaman |
+| JavaScript | Interaktivitas halaman |
+| Chart.js | Visualisasi data dashboard |
+| Vite | Build tool frontend |
+| Composer | Dependency manager PHP |
+| npm | Dependency manager JavaScript |
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## 6. Persyaratan Sistem
+
+Untuk menjalankan aplikasi secara lokal, diperlukan:
+- PHP versi 8.2 atau lebih baru.
+- Composer.
+- MySQL atau MariaDB.
+- Node.js dan npm.
+- Git.
+- Web browser.
+
+XAMPP dapat digunakan sebagai lingkungan pengembangan lokal untuk menjalankan Apache dan MySQL.
+
+## 7. Instalasi dan Konfigurasi
+
+### 7.1 Clone Repository
+
+```bash
+git clone https://github.com/DhanyErlangga192/StockEase.git
+```
+
+Masuk ke direktori proyek:
+
+```bash
+cd StockEase
+```
+
+### 7.2 Instalasi Dependencies
+
+Instal dependensi PHP:
+
+```bash
+composer install
+```
+
+Instal dependensi JavaScript:
+
+```bash
+npm install
+```
+
+### 7.3 Konfigurasi Environment
+
+Salin file `.env.example` menjadi `.env`:
+
+Windows CMD:
+
+```bash
+copy .env.example .env
+```
+
+Sesuaikan konfigurasi database pada file `.env`:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=stockease_db
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Sesuaikan username dan password dengan konfigurasi MySQL pada lingkungan masing-masing.
+
+### 7.4 Generate Application Key
+
+```bash
+php artisan key:generate
+```
+
+### 7.5 Membuat Database
+
+Buat database dengan nama `stockease_db` melalui phpMyAdmin atau MySQL.
+
+### 7.6 Menjalankan Migration
+
+```bash
+php artisan migrate
+```
+
+### 7.7 Menjalankan Aplikasi
+
+Jalankan server Laravel:
+
+```bash
+php artisan serve
+```
+
+Jalankan Vite pada terminal terpisah:
+
+```bash
+npm run dev
+```
+
+Aplikasi dapat diakses melalui alamat:
+
+```text
+http://127.0.0.1:8000
+```
+
+## 8. Struktur Direktori
+
+```text
+StockEase/
+├── app/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   └── Middleware/
+│   ├── Models/
+│   └── Providers/
+├── bootstrap/
+├── config/
+├── database/
+│   ├── factories/
+│   ├── migrations/
+│   └── seeders/
+├── public/
+├── resources/
+│   ├── css/
+│   ├── js/
+│   └── views/
+├── routes/
+├── storage/
+├── tests/
+├── .env.example
+├── .gitignore
+├── artisan
+├── composer.json
+├── package.json
+└── vite.config.js
+```
+
+## 9. Identitas Akademik
+
+| Keterangan | Informasi |
+|---|---|
+| Nama Proyek | StockEase |
+| Mata Kuliah | Pemrograman Berbasis Platform (PBP) |
+| Program Studi | Teknik Informatika |
+| Fakultas | Fakultas Teknik |
+| Universitas | Universitas Negeri Surabaya |
+| Dosen Pengampu | Rifqi Abdillah, M.Kom. |
+| Tahun Akademik | 2026 |
+
+## 10. Repository
+
+Source code StockEase disimpan dan dikelola menggunakan GitHub.
+
+Repository: https://github.com/DhanyErlangga192/StockEase
+
+## 11. Status Pengembangan
+
+Pengembangan fitur utama dan pengujian fungsional aplikasi telah diselesaikan pada lingkungan lokal. Repository GitHub telah dibuat dan source code telah diunggah.
+
+Tahap selanjutnya meliputi deployment aplikasi ke lingkungan hosting, pengujian pada lingkungan produksi, serta finalisasi dokumentasi proyek.
